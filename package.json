@@ -1,0 +1,11 @@
+{
+  "name": "dsh-meeting-notes-skill-demo",
+  "version": "1.0.0",
+  "description": "为 DeepSeek Harness 提供会议纪要整理技能。",
+  "type": "module",
+  "main": "index.js",
+  "exports": { ".": "./index.js", "./cordis.patch.yml": "./cordis.patch.yml", "./package.json": "./package.json" },
+  "files": ["index.js", "cordis.patch.yml", "SKILL.md"],
+  "dsh": { "bundle": { "patch": "./cordis.patch.yml" } }
+}
+
