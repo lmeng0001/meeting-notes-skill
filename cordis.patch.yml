@@ -1,0 +1,4 @@
+- insert:
+    - id: meeting-notes-demo-provider
+      name: 'dsh-meeting-notes-skill-demo'
+
